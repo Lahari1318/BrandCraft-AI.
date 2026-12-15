@@ -30,6 +30,7 @@ The platform simplifies branding by providing AI-assisted ideas, marketing conte
 | AI Model | GPT-OSS-20B |
 | Thumbnail Design | SVG |
 | Version Control | GitHub |
+| Deployment | Render |
 
 ## Screenshots
 
@@ -141,7 +142,13 @@ Open http://127.0.0.1:5500/index.html in your browser.
 
 ## Project Status
 
-Functional local development prototype developed as part of a hackathon project.
+## Project Status
+
+Successfully deployed on Render.
+
+Developed as part of a hackathon project, BrandCraft AI
+is an AI-powered branding and content generation
+platform accessible through a live web application.
 
 ## Note
 
