@@ -552,22 +552,7 @@ def chat(message: ChatMessage):
                 "done": True,
                 "session_id": session_id
             }
-            # Frontend hosting for deployment
-from pathlib import Path
-from fastapi.staticfiles import StaticFiles
-from fastapi.responses import RedirectResponse
-
-FRONTEND_DIR = Path(__file__).resolve().parent.parent / "frontend"
-
-app.mount(
-    "/app",
-    StaticFiles(directory=str(FRONTEND_DIR), html=True),
-    name="frontend"
-)
-
-@app.get("/demo")
-def demo():
-    return RedirectResponse(url="/app/")
+  
 
         # All other guided features
         if feature and answers:
@@ -609,3 +594,20 @@ def demo():
             status_code=502,
             detail="Generation failed. Check backend terminal."
         )
+
+        # Frontend hosting for deployment
+from pathlib import Path
+from fastapi.staticfiles import StaticFiles
+from fastapi.responses import RedirectResponse
+
+FRONTEND_DIR = Path(__file__).resolve().parent.parent / "frontend"
+
+app.mount(
+    "/app",
+    StaticFiles(directory=str(FRONTEND_DIR), html=True),
+    name="frontend"
+)
+
+@app.get("/demo")
+def demo():
+    return RedirectResponse(url="/app/")
