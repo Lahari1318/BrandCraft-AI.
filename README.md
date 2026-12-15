@@ -5,6 +5,9 @@
 BrandCraft AI is a web-based application that helps businesses, entrepreneurs, content creators, and small shop owners generate creative branding and marketing content using artificial intelligence.
 
 The platform simplifies branding by providing AI-assisted ideas, marketing content, and customizable YouTube thumbnail designs.
+## Live Demo
+
+[Launch BrandCraft AI](https://brandcraft-ai-gnkj.onrender.com/app/)
 
 ## Features
 
