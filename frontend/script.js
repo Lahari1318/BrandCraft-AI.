@@ -6,8 +6,11 @@ document.addEventListener("DOMContentLoaded", () => {
   const newChatBtn = document.getElementById("new-chat-btn");
   const featureButtons = document.querySelectorAll(".feature-btn");
   const chatItems = document.querySelectorAll(".chat-item");
-
-  const API = "http://127.0.0.1:8000/api/chat";
+const API =
+  window.location.port === "5500" ||
+  window.location.protocol === "file:"
+    ? "http://127.0.0.1:8000/api/chat"
+    : "/api/chat";
 
   let currentFeature = null;
   let currentQuestionIndex = 0;
