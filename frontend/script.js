@@ -166,7 +166,7 @@ function formatAIResponse(value) {
         </div>
         <div class="bg-gray-100 rounded-2xl px-5 py-4
                     max-w-[85%] overflow-hidden">
-          <div class="response-content">${formatText(content)}</div>
+          <div class="response-content">${formatAIResponse(content)}</div>
         </div>
       `;
     }
