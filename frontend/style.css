@@ -83,3 +83,163 @@
   background: #d1d5db;
   border-radius: 10px;
 }
+/* Fixed chat layout */
+
+main {
+  min-width: 0;
+  min-height: 0;
+}
+
+main > div {
+  min-height: 0;
+  overflow: hidden;
+}
+
+main > div > .max-w-3xl {
+  height: 100%;
+  max-height: 800px;
+  min-height: 0;
+}
+
+main > div > .max-w-3xl > div {
+  height: 100%;
+  min-height: 0;
+}
+
+/* Keep header and input fixed */
+
+main .bg-gradient-to-r {
+  flex-shrink: 0;
+}
+
+main .border-t {
+  flex-shrink: 0;
+}
+
+/* Only messages should scroll */
+
+#chat-messages {
+  flex: 1 1 0%;
+  min-height: 0 !important;
+  max-height: none !important;
+  overflow-y: auto;
+  overflow-x: hidden;
+  scrollbar-width: thin;
+  scrollbar-color: #b7a3df transparent;
+  overscroll-behavior: contain;
+}
+
+/* AI response formatting */
+
+.response-content {
+  line-height: 1.7;
+  overflow-wrap: anywhere;
+  min-width: 0;
+}
+
+.response-content p {
+  margin: 8px 0;
+}
+
+.response-content h1,
+.response-content h2,
+.response-content h3,
+.response-content h4 {
+  font-weight: 700;
+  color: #553C9A;
+  margin: 16px 0 10px;
+}
+
+.response-content h1 {
+  font-size: 22px;
+}
+
+.response-content h2 {
+  font-size: 19px;
+}
+
+.response-content h3 {
+  font-size: 17px;
+}
+
+.response-content strong {
+  font-weight: 700;
+}
+
+.response-content ul {
+  list-style-type: disc;
+  padding-left: 22px;
+  margin: 10px 0;
+}
+
+.response-content ol {
+  list-style-type: decimal;
+  padding-left: 22px;
+  margin: 10px 0;
+}
+
+.response-content li {
+  margin: 5px 0;
+}
+
+/* Formatted tables */
+
+.response-content table {
+  display: block;
+  width: 100%;
+  overflow-x: auto;
+  border-collapse: collapse;
+  margin: 15px 0;
+  font-size: 14px;
+}
+
+.response-content th,
+.response-content td {
+  border: 1px solid #ddd6fe;
+  padding: 10px 12px;
+  text-align: left;
+}
+
+.response-content th {
+  background-color: #6B46C1;
+  color: white;
+  font-weight: 600;
+}
+
+.response-content tr:nth-child(even) {
+  background-color: #f5f3ff;
+}
+
+.response-content hr {
+  border: none;
+  border-top: 1px solid #ddd6fe;
+  margin: 18px 0;
+}
+
+.response-content pre {
+  overflow-x: auto;
+  padding: 12px;
+  background: #ede9fe;
+  border-radius: 8px;
+}
+
+.response-content a {
+  color: #6B46C1;
+  text-decoration: underline;
+}
+
+.response-content img {
+  max-width: 100%;
+}
+
+/* Mobile screen adjustment */
+
+@media (max-width: 767px) {
+  main > div {
+    padding: 8px;
+  }
+
+  #chat-messages {
+    padding: 12px;
+  }
+}
