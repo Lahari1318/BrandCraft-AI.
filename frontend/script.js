@@ -32,9 +32,24 @@ const API =
       .replace(/'/g, "&#39;");
   }
 
-  function formatText(value) {
-    return escapeHTML(value).replace(/\n/g, "<br>");
+ function formatText(value) {
+  return escapeHTML(value).replace(/\n/g, "<br>");
+}
+
+function formatAIResponse(value) {
+  const text = String(value ?? "");
+
+  if (window.marked && window.DOMPurify) {
+    return DOMPurify.sanitize(
+      marked.parse(text, {
+        gfm: true,
+        breaks: true
+      })
+    );
   }
+
+  return formatText(text);
+}
 
   const welcomeMessage = `
     <div class="flex items-start gap-4">
